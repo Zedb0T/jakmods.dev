@@ -39,8 +39,8 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-Speedrun-Practice/releases/download/v0.5.9/macos-intel-v0.5.9.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 47,
-            "linux": 3,
+            "windows": 48,
+            "linux": 4,
             "macos": 1
           }
         },
@@ -857,7 +857,7 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-Randomizer/releases/download/v0.6.4/macos-intel-v0.6.4.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 694,
+            "windows": 696,
             "linux": 88,
             "macos": 36
           }
@@ -1180,7 +1180,7 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-RCO/releases/download/v0.3.0/macos-intel-v0.3.0.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 168,
+            "windows": 169,
             "linux": 23,
             "macos": 11
           }
@@ -1569,7 +1569,7 @@
           },
           "assetDownloadCounts": {
             "windows": 570,
-            "linux": 92,
+            "linux": 94,
             "macos": 33
           }
         },
@@ -1590,7 +1590,7 @@
           },
           "assetDownloadCounts": {
             "windows": 280,
-            "linux": 43,
+            "linux": 44,
             "macos": 16
           }
         },
@@ -1656,8 +1656,8 @@
             "macos": "https://github.com/Hat-Kid/og-j1-board/releases/download/v0.0.6/macos-intel-v0.0.6.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 930,
-            "linux": 154,
+            "windows": 931,
+            "linux": 155,
             "macos": 27
           }
         },
@@ -1918,7 +1918,7 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-Microtransactions/releases/download/v0.2.7/macos-intel-v0.2.7.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 314,
+            "windows": 315,
             "linux": 56,
             "macos": 14
           }
@@ -1960,7 +1960,7 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-Microtransactions/releases/download/v0.2.5/macos-intel-v0.2.5.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 180,
+            "windows": 181,
             "linux": 10,
             "macos": 16
           }
@@ -2094,7 +2094,7 @@
             "macos": "https://github.com/dallmeyer/OG-OrbHunt/releases/download/v1.10.13/macos-intel-v1.10.13.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 249,
+            "windows": 250,
             "linux": 19,
             "macos": 20
           }
@@ -2658,7 +2658,7 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-Patched/releases/download/v1.1.3/macos-intel-v1.1.3.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1672,
+            "windows": 1674,
             "linux": 278,
             "macos": 51
           }
@@ -2837,7 +2837,7 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-Fricked/releases/download/v1.0.3/macos-intel-v1.0.3.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 462,
+            "windows": 463,
             "linux": 48,
             "macos": 36
           }
@@ -3108,7 +3108,7 @@
             "macos": "https://github.com/EvelynTSMG/Jak-EveBase/releases/download/v0.1.2/macos-intel-v0.1.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 2004,
+            "windows": 2005,
             "linux": 378,
             "macos": 42
           }
@@ -3287,8 +3287,8 @@
             "macos": "https://github.com/mfOliveira19/GordonAndDaxter-Mod/releases/download/v1.0.6/macos-intel-v1.0.6.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 821,
-            "linux": 142,
+            "windows": 822,
+            "linux": 143,
             "macos": 17
           }
         },
@@ -3754,7 +3754,7 @@
           },
           "assetDownloadCounts": {
             "windows": 535,
-            "linux": 45,
+            "linux": 46,
             "macos": 14
           }
         },
@@ -3841,7 +3841,7 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 1604,
+            "windows": 1605,
             "linux": 0,
             "macos": 0
           }
@@ -3888,8 +3888,8 @@
             "macos": "https://github.com/ArchipelaGOAL/ArchipelaGOAL/releases/download/v0.5.9/macos-intel-v0.5.9.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1537,
-            "linux": 163,
+            "windows": 1557,
+            "linux": 167,
             "macos": 24
           }
         },
@@ -4015,7 +4015,7 @@
           },
           "assetDownloadCounts": {
             "windows": 145,
-            "linux": 11,
+            "linux": 12,
             "macos": 11
           }
         },
@@ -4293,7 +4293,7 @@
             "macos": "https://github.com/narramoment/ArchipelaGOAL-II/releases/download/v1.3.1/macos-intel-v1.3.1.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 4,
+            "windows": 15,
             "linux": 1,
             "macos": 1
           }
@@ -4762,7 +4762,7 @@
             "macos": "https://github.com/Blake645/ArchipelaGOAL-3/releases/download/v3.2.0/macos-intel-v3.4.0.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 52,
+            "windows": 61,
             "linux": 2,
             "macos": 1
           }
@@ -5945,8 +5945,8 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 948,
-            "linux": 220,
+            "windows": 951,
+            "linux": 222,
             "macos": 0
           }
         },
@@ -6498,7 +6498,7 @@
           },
           "assetDownloadCounts": {
             "windows": 196,
-            "linux": 22,
+            "linux": 23,
             "macos": 2
           }
         },
@@ -6943,8 +6943,8 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-Daxter2/releases/download/v1.1.2/macos-intel-v1.1.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1007,
-            "linux": 168,
+            "windows": 1008,
+            "linux": 170,
             "macos": 14
           }
         },
@@ -7083,8 +7083,8 @@
             "macos": "https://github.com/myogmods/Jak-the-Mercenary/releases/download/v0.0.5/macos-intel-v0.0.5.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 198,
-            "linux": 23,
+            "windows": 199,
+            "linux": 24,
             "macos": 1
           }
         },
@@ -7430,7 +7430,7 @@
             "macos": "https://github.com/RealOfficialKraken/pre-release--Jak3HMPlus/releases/download/v1.0.2/macos-intel-v1.0.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1436,
+            "windows": 1439,
             "linux": 206,
             "macos": 20
           }
@@ -8233,7 +8233,7 @@
             "macos": "https://github.com/RealOfficialKraken/roguelikejakii/releases/download/v0.0.54/macos-intel-v0.0.54.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1634,
+            "windows": 1637,
             "linux": 243,
             "macos": 27
           }
@@ -8805,7 +8805,7 @@
             "macos": "https://github.com/CraiyDev/Better-Dark-Jak/releases/download/v0.0.2/macos-intel-v0.0.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 2354,
+            "windows": 2356,
             "linux": 432,
             "macos": 40
           }
@@ -8873,7 +8873,7 @@
           },
           "assetDownloadCounts": {
             "windows": 251,
-            "linux": 31,
+            "linux": 32,
             "macos": 18
           }
         },
@@ -9210,8 +9210,8 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-ILs/releases/download/v0.1.20/macos-intel-v0.1.20.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 66,
-            "linux": 7,
+            "windows": 67,
+            "linux": 8,
             "macos": 0
           }
         },
@@ -10884,7 +10884,7 @@
             "macos": "https://github.com/MikeGamePro/OG-Complicated/releases/download/v1.7.4/macos-intel-v1.7.4.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 22,
+            "windows": 23,
             "linux": 5,
             "macos": 4
           }
@@ -12488,8 +12488,8 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 4948,
-            "linux": 726,
+            "windows": 4953,
+            "linux": 728,
             "macos": 0
           }
         },
@@ -12683,7 +12683,7 @@
           },
           "assetDownloadCounts": {
             "windows": 758,
-            "linux": 110,
+            "linux": 111,
             "macos": 0
           }
         },
@@ -12853,7 +12853,7 @@
           },
           "assetDownloadCounts": {
             "windows": 857,
-            "linux": 126,
+            "linux": 127,
             "macos": 36
           }
         },
@@ -13088,7 +13088,7 @@
           },
           "assetDownloadCounts": {
             "windows": 1784,
-            "linux": 282,
+            "linux": 285,
             "macos": 69
           }
         },
@@ -13152,8 +13152,8 @@
             "macos": "https://github.com/Cuttlefishthesage/OG-Mod-Base-Glacier/releases/download/v1.0.9/macos-intel-v1.0.9.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1395,
-            "linux": 209,
+            "windows": 1396,
+            "linux": 211,
             "macos": 64
           }
         },
@@ -13173,7 +13173,7 @@
             "macos": "https://github.com/Cuttlefishthesage/OG-Mod-Base-Glacier/releases/download/v1.0.8/macos-intel-v1.0.8.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 23,
+            "windows": 24,
             "linux": 9,
             "macos": 20
           }
@@ -13238,7 +13238,7 @@
             "macos": "https://github.com/Cuttlefishthesage/BrumeVillage/releases/download/v1.0.3/macos-intel-v1.0.3.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 3660,
+            "windows": 3667,
             "linux": 578,
             "macos": 109
           }
@@ -13304,7 +13304,7 @@
             "macos": "https://github.com/Cuttlefishthesage/ErodedCoast/releases/download/v5.0.3/macos-intel-v5.0.3.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 2148,
+            "windows": 2151,
             "linux": 348,
             "macos": 76
           }
@@ -13411,8 +13411,8 @@
             "macos": "https://github.com/slak1-OG-mods/jak1-sandpit-level/releases/download/v2.0.1-modbase-merge.4/macos-intel-v2.0.1-modbase-merge.4.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1028,
-            "linux": 141,
+            "windows": 1029,
+            "linux": 142,
             "macos": 35
           }
         },
@@ -13638,5 +13638,5 @@
     }
   },
   "texturePacks": {},
-  "lastUpdated": "2026-12-10T10:59:47.209Z"
+  "lastUpdated": "2026-12-11T04:04:59.212Z"
 }
