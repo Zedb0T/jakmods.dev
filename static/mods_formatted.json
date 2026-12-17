@@ -2682,7 +2682,7 @@
           },
           "assetDownloadCounts": {
             "windows": 1686,
-            "linux": 279,
+            "linux": 280,
             "macos": 54
           }
         },
@@ -3911,7 +3911,7 @@
             "macos": "https://github.com/ArchipelaGOAL/ArchipelaGOAL/releases/download/v0.5.9/macos-intel-v0.5.9.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1691,
+            "windows": 1692,
             "linux": 177,
             "macos": 24
           }
@@ -4806,7 +4806,7 @@
             "macos": "https://github.com/Blake645/ArchipelaGOAL-3/releases/download/v3.2.0/macos-intel-v3.4.0.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 113,
+            "windows": 114,
             "linux": 5,
             "macos": 1
           }
@@ -9005,7 +9005,7 @@
             "macos": "https://github.com/gratefulforest/Platformia/releases/download/v0.0.1/macos-intel-v0.0.1.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 616,
+            "windows": 617,
             "linux": 73,
             "macos": 22
           }
@@ -12748,7 +12748,7 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 763,
+            "windows": 764,
             "linux": 111,
             "macos": 0
           }
@@ -13704,5 +13704,5 @@
     }
   },
   "texturePacks": {},
-  "lastUpdated": "2026-12-17T19:29:24.646Z"
+  "lastUpdated": "2026-12-17T22:57:51.451Z"
 }
