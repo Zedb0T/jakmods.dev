@@ -39,7 +39,7 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 7,
+            "windows": 9,
             "linux": 2,
             "macos": 0
           }
@@ -62,7 +62,7 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-Speedrun-Practice/releases/download/v0.5.9/macos-intel-v0.5.9.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 53,
+            "windows": 54,
             "linux": 5,
             "macos": 1
           }
@@ -200,7 +200,7 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-Speedrun-Practice/releases/download/v0.5.2/macos-intel-v0.5.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 252,
+            "windows": 253,
             "linux": 27,
             "macos": 4
           }
@@ -3864,7 +3864,7 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 1608,
+            "windows": 1610,
             "linux": 0,
             "macos": 0
           }
@@ -3911,7 +3911,7 @@
             "macos": "https://github.com/ArchipelaGOAL/ArchipelaGOAL/releases/download/v0.5.9/macos-intel-v0.5.9.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1690,
+            "windows": 1691,
             "linux": 177,
             "macos": 24
           }
@@ -4806,7 +4806,7 @@
             "macos": "https://github.com/Blake645/ArchipelaGOAL-3/releases/download/v3.2.0/macos-intel-v3.4.0.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 108,
+            "windows": 113,
             "linux": 5,
             "macos": 1
           }
@@ -7127,7 +7127,7 @@
             "macos": "https://github.com/myogmods/Jak-the-Mercenary/releases/download/v0.0.5/macos-intel-v0.0.5.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 205,
+            "windows": 206,
             "linux": 27,
             "macos": 2
           }
@@ -7260,7 +7260,7 @@
             "macos": "https://github.com/RealOfficialKraken/updated-HeroModePlus/releases/download/v1.0.1/macos-intel-v1.0.1.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 966,
+            "windows": 967,
             "linux": 130,
             "macos": 7
           }
@@ -7474,7 +7474,7 @@
             "macos": "https://github.com/RealOfficialKraken/pre-release--Jak3HMPlus/releases/download/v1.0.2/macos-intel-v1.0.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1468,
+            "windows": 1469,
             "linux": 210,
             "macos": 21
           }
@@ -8277,7 +8277,7 @@
             "macos": "https://github.com/RealOfficialKraken/roguelikejakii/releases/download/v0.0.54/macos-intel-v0.0.54.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1645,
+            "windows": 1646,
             "linux": 244,
             "macos": 27
           }
@@ -8849,7 +8849,7 @@
             "macos": "https://github.com/CraiyDev/Better-Dark-Jak/releases/download/v0.0.2/macos-intel-v0.0.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 2385,
+            "windows": 2386,
             "linux": 436,
             "macos": 40
           }
@@ -9138,7 +9138,7 @@
             "macos": "https://github.com/Nick0778/OG-Jak2-Defend-The-Portwall/releases/download/v1.1.0/macos-intel-v2.0.0.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 605,
+            "windows": 606,
             "linux": 80,
             "macos": 10
           }
@@ -13153,7 +13153,7 @@
             "macos": "https://github.com/Cuttlefishthesage/LL-OpenGOAL-ModBase/releases/download/v4.3.4/macos-intel-v4.3.4.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1790,
+            "windows": 1791,
             "linux": 287,
             "macos": 69
           }
@@ -13704,5 +13704,5 @@
     }
   },
   "texturePacks": {},
-  "lastUpdated": "2026-12-17T14:47:25.447Z"
+  "lastUpdated": "2026-12-17T19:29:24.646Z"
 }
